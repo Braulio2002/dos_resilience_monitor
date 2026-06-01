@@ -1,0 +1,29 @@
+[
+  {
+    "name": "API QA",
+    "base_url": "https://qa-api.empresa.com",
+    "environment": "qa",
+    "authorized": true,
+    "owner": "Equipo DevSecOps",
+    "max_vus": 100,
+    "max_duration_minutes": 10
+  },
+  {
+    "name": "API Staging",
+    "base_url": "https://staging-api.empresa.com",
+    "environment": "staging",
+    "authorized": true,
+    "owner": "Equipo SRE",
+    "max_vus": 200,
+    "max_duration_minutes": 15
+  },
+  {
+    "name": "API Produccion",
+    "base_url": "https://api.empresa.com",
+    "environment": "production",
+    "authorized": false,
+    "owner": "Equipo Plataforma",
+    "max_vus": 0,
+    "max_duration_minutes": 0
+  }
+]

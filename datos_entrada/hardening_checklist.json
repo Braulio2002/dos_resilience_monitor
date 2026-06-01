@@ -1,0 +1,118 @@
+{
+  "linux": [
+    {
+      "control": "net.ipv4.tcp_syncookies",
+      "expected_value": "1",
+      "description": "Activar SYN Cookies para mitigar SYN Flood",
+      "area": "Linux Kernel"
+    },
+    {
+      "control": "net.ipv4.tcp_max_syn_backlog",
+      "expected_value": "2048",
+      "description": "Aumentar backlog de conexiones SYN half-open",
+      "area": "Linux Kernel"
+    },
+    {
+      "control": "net.ipv4.tcp_synack_retries",
+      "expected_value": "2",
+      "description": "Reducir reintentos SYN-ACK",
+      "area": "Linux Kernel"
+    },
+    {
+      "control": "ufw/iptables activo",
+      "expected_value": "true",
+      "description": "Firewall perimetral activo con reglas definidas",
+      "area": "Linux Kernel"
+    }
+  ],
+  "web_server": [
+    {
+      "control": "rate_limiting",
+      "expected_value": "true",
+      "description": "Rate limiting por IP configurado",
+      "area": "Nginx/Apache"
+    },
+    {
+      "control": "connection_limiting",
+      "expected_value": "true",
+      "description": "Límite de conexiones concurrentes por IP",
+      "area": "Nginx/Apache"
+    },
+    {
+      "control": "safe_timeouts",
+      "expected_value": "true",
+      "description": "Timeouts de conexión y lectura ajustados",
+      "area": "Nginx/Apache"
+    },
+    {
+      "control": "worker_limits",
+      "expected_value": "true",
+      "description": "Límites de workers revisados según recursos",
+      "area": "Nginx/Apache"
+    }
+  ],
+  "infrastructure": [
+    {
+      "control": "waf_or_cdn",
+      "expected_value": "true",
+      "description": "WAF o CDN (Cloudflare, AWS CloudFront) activo",
+      "area": "Infraestructura"
+    },
+    {
+      "control": "load_balancer",
+      "expected_value": "true",
+      "description": "Balanceador de carga configurado",
+      "area": "Infraestructura"
+    },
+    {
+      "control": "autoscaling",
+      "expected_value": "true",
+      "description": "Autoscaling configurado para picos de tráfico",
+      "area": "Infraestructura"
+    },
+    {
+      "control": "ddos_protection",
+      "expected_value": "true",
+      "description": "Protección DDoS (AWS Shield, Azure DDoS) activa",
+      "area": "Infraestructura"
+    },
+    {
+      "control": "monitoring",
+      "expected_value": "true",
+      "description": "Monitoreo de CPU, memoria, red y disco activo",
+      "area": "Infraestructura"
+    }
+  ],
+  "api": [
+    {
+      "control": "rate_limiting_per_user",
+      "expected_value": "true",
+      "description": "Rate limiting por usuario o API key",
+      "area": "API"
+    },
+    {
+      "control": "throttling",
+      "expected_value": "true",
+      "description": "Throttling configurado",
+      "area": "API"
+    },
+    {
+      "control": "circuit_breaker",
+      "expected_value": "true",
+      "description": "Circuit breaker implementado",
+      "area": "API"
+    },
+    {
+      "control": "caching",
+      "expected_value": "true",
+      "description": "Caché en endpoints de lectura configurada",
+      "area": "API"
+    },
+    {
+      "control": "graceful_degradation",
+      "expected_value": "true",
+      "description": "Degradación graceful ante alta carga",
+      "area": "API"
+    }
+  ]
+}
